@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Document metadata and responsive viewport configuration -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit | Campus Student Fitness Club</title>
+
+  <!-- Link to external stylesheet -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       2. SIDE NAVIGATION (Fixed vertical navigation on the left)
+       ========================================================= -->
+  <nav class="side-nav" aria-label="Primary Navigation">
+    <div class="nav-brand">
+      <span class="brand-badge">KF</span>
+      <span class="brand-text">KampusFit</span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#banner" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#coach" class="nav-link">Coach</a></li>
+      <li><a href="#join" class="nav-link">Join</a></li>
+    </ul>
+
+    <div class="nav-footer">
+      <p>Student Fitness Club</p>
+    </div>
+  </nav>
+
+  <!-- Main content wrapper offset from the fixed left sidebar -->
+  <main class="main-content">
+
+    <!-- =========================================================
+         1. TRANSPARENT IMAGE TEXT (Full-width banner with rgba overlay)
+         ========================================================= -->
+    <header id="banner" class="hero-banner">
+      <img
+        src="images/banner.jpg"
+        alt="Students training together on the campus athletic track"
+        class="hero-image"
+      >
+      <!-- Semi-transparent rgba text overlay centered on the banner -->
+      <div class="hero-overlay">
+        <h1>KampusFit</h1>
+        <p class="hero-tagline">Move Together. Grow Stronger. Your Campus Fitness Community.</p>
+        <a href="#join" class="hero-cta">Join the Club</a>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         ABOUT SECTION (Club overview and weekly highlights)
+         ========================================================= -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <span class="section-eyebrow">Who We Are</span>
+        <h2 class="section-title">About KampusFit</h2>
+        <p class="section-lead">
+          KampusFit is a student-led fitness and wellness club built for every fitness level.
+          Whether you are training for your first 5K, building strength between lectures, or
+          unwinding with group mobility sessions, our community keeps you consistent and motivated.
+        </p>
+
+        <div class="highlights-grid">
+          <article class="highlight-card">
+            <h3>Group Workouts</h3>
+            <p>Four weekly coach-guided sessions covering running, HIIT, strength circuits, and yoga.</p>
+          </article>
+          <article class="highlight-card">
+            <h3>Beginner Friendly</h3>
+            <p>Every drill scales to your pace so newcomers and experienced athletes train side by side.</p>
+          </article>
+          <article class="highlight-card">
+            <h3>Campus Community</h3>
+            <p>Connect with fellow students, track personal milestones, and join weekend outdoor challenges.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. PROFILE CARD (Meet the Coach section)
+         ========================================================= -->
+    <section id="coach" class="section coach-section">
+      <div class="container">
+        <span class="section-eyebrow">Guidance &amp; Support</span>
+        <h2 class="section-title">Meet the Coach</h2>
+
+        <div class="profile-card">
+          <!-- Round coach portrait image -->
+          <img
+            src="images/coach.jpg"
+            alt="Coach Maya Lin smiling in the fitness studio"
+            class="profile-avatar"
+          >
+
+          <h3 class="profile-name">Coach Maya Lin</h3>
+          <p class="profile-title">Certified Strength &amp; Conditioning Coach</p>
+          <p class="profile-bio">
+            With 7 years of collegiate athletic coaching experience, Maya designs inclusive
+            training plans that help busy students build energy, mobility, and lifelong fitness habits.
+          </p>
+
+          <!-- At least three social media links -->
+          <div class="social-links" role="group" aria-label="Coach social media links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>Instagram</span>
+            </a>
+
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+              <span>YouTube</span>
+            </a>
+          </div>
+
+          <!-- Contact button -->
+          <button type="button" id="contactCoachBtn" class="contact-btn">Contact</button>
+          <p id="coachContactNote" class="coach-contact-note" hidden>
+            Reach Coach Maya at <strong>coach.maya@kampusfit.edu</strong> or drop by Studio B, Mon–Thu 5:00 PM.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4 & 5. FORM ON IMAGE + PROGRESS BAR (Join section)
+         ========================================================= -->
+    <section id="join" class="join-section">
+      <!-- Background image layer -->
+      <img
+        src="images/join-bg.jpg"
+        alt="Modern university fitness studio"
+        class="join-bg-image"
+      >
+      <div class="join-backdrop">
+        <div class="form-card">
+          <span class="section-eyebrow">Become a Member</span>
+          <h2 class="form-title">Join KampusFit</h2>
+          <p class="form-subtitle">Complete all four fields below to reserve your spot in this semester's sessions.</p>
+
+          <!-- 5. Progress Bar (JavaScript updates width, text percentage, and 100% message) -->
+          <div class="progress-wrapper" aria-live="polite">
+            <div class="progress-header">
+              <span class="progress-label">Form Completion</span>
+              <span id="progressText" class="progress-percent">0%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack">
+              <div id="progressFill" class="progress-fill"></div>
+            </div>
+            <p id="progressMessage" class="progress-message">Fill in all 4 fields to get started.</p>
+          </div>
+
+          <!-- 4. Sign-Up Form with required fields -->
+          <form id="joinForm" class="signup-form">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="e.g., Aiman Hakim"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="e.g., aiman@student.edu"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="e.g., 012-3456789"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="activity">Preferred Activity</label>
+              <select id="activity" name="activity" required>
+                <option value="">-- Select an activity --</option>
+                <option value="Running Club">Running Club</option>
+                <option value="HIIT &amp; Strength">HIIT &amp; Strength</option>
+                <option value="Yoga &amp; Mobility">Yoga &amp; Mobility</option>
+                <option value="Functional Circuit">Functional Circuit</option>
+              </select>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Registration</button>
+          </form>
+
+          <!-- Confirmation feedback shown after form submission -->
+          <div id="formFeedback" class="form-feedback" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page Footer -->
+    <footer class="site-footer">
+      <p>&copy; 2026 KampusFit Student Club. Built for Campus Wellness.</p>
+    </footer>
+
+  </main>
+
+  <!-- Link to external JavaScript file -->
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
