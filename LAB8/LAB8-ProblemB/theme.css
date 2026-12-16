@@ -1,0 +1,161 @@
+/* ==========================================================================
+   1. Theme Variables & Typography
+   Defines TechZone's purple and amber-gold palette and sets Google Fonts
+   for headings (Poppins) and body copy (Open Sans) with 1.6 line-height.
+   ========================================================================== */
+:root {
+  --bs-primary: #6D28D9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: 'Open Sans', Arial, sans-serif;
+  --tz-purple: #5E22D6;
+  --tz-navy: #1E1B4B;
+  --tz-gold: #FBBF24;
+  --tz-gold-hover: #F59E0B;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   2. Primary & Cart Button Overrides
+   Styles .btn-primary and .btn-cart with the amber-gold accent and dark text.
+   ========================================================================== */
+.btn-primary,
+.btn-cart {
+  --bs-btn-bg: var(--tz-gold);
+  --bs-btn-border-color: var(--tz-gold);
+  --bs-btn-color: var(--tz-navy);
+  --bs-btn-hover-bg: var(--tz-gold-hover);
+  --bs-btn-hover-border-color: var(--tz-gold-hover);
+  --bs-btn-hover-color: var(--tz-navy);
+  --bs-btn-active-bg: #D97706;
+  --bs-btn-active-border-color: #D97706;
+  --bs-btn-active-color: var(--tz-navy);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   3. Navigation Bar Styling
+   Purple navbar with brand styling and an underlined gold active link.
+   ========================================================================== */
+.navbar {
+  background-color: var(--tz-purple);
+}
+
+.navbar-brand {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+  color: var(--tz-gold);
+  font-weight: 600;
+  border-bottom: 2px solid var(--tz-gold);
+}
+
+/* ==========================================================================
+   4. Hero Header Banner
+   Dark navy-to-purple cover background with white text and visual card.
+   ========================================================================== */
+.hero-header {
+  background-color: var(--tz-navy);
+  background-image: linear-gradient(125deg, #1E1B4B 0%, #312E81 45%, #5B21B6 100%);
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+}
+
+.hero-subtitle {
+  color: #E0E7FF;
+  max-width: 460px;
+}
+
+.hero-visual-box {
+  background-color: #17133A;
+  border-radius: 14px;
+  min-height: 220px;
+  max-width: 420px;
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.35);
+}
+
+.hero-accent-dot {
+  position: absolute;
+  top: 24px;
+  right: 28px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: var(--tz-gold);
+}
+
+/* ==========================================================================
+   5. Section Headings & Product Cards
+   Adds gold underline on section headings, gradient picture areas, and hover lift.
+   ========================================================================== */
+.section-title {
+  color: var(--tz-navy);
+  font-weight: 700;
+  display: inline-block;
+  border-bottom: 3px solid var(--tz-gold);
+  padding-bottom: 6px;
+}
+
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #E5E7EB;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-img-area {
+  height: 170px;
+}
+
+.product-grad-1 {
+  background: linear-gradient(135deg, #A78BFA 0%, #6D28D9 100%);
+}
+
+.product-grad-2 {
+  background: linear-gradient(135deg, #F59E0B 0%, #7C3AED 100%);
+}
+
+.product-grad-3 {
+  background: linear-gradient(135deg, #93A5CF 0%, #1E293B 100%);
+}
+
+.product-price {
+  color: #6D28D9;
+  font-size: 1.05rem;
+}
+
+/* ==========================================================================
+   6. Contact Section & Footer Styling
+   Light lavender surface for Contact Us and dark footer with white text.
+   ========================================================================== */
+.contact-section {
+  background-color: #F6F5FA;
+}
+
+footer {
+  background-color: #212529;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
